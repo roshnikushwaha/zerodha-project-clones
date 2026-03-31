@@ -1,0 +1,13 @@
+import OpenAccount from "../OpenAccount";
+import Hero from "./Hero";
+import Brokerage from "./Brokerage";
+
+export default function PricingPage(){
+    return(
+        <div>
+            <Hero/>
+            <OpenAccount/>
+            <Brokerage/>
+        </div>
+    )
+}
